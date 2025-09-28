@@ -1,12 +1,15 @@
+@file:Suppress("unused")
+
 package ir.farsroidx.m31
 
 import com.intellij.openapi.util.IconLoader
 
-object Andromeda {
+object AndromedaPlugin {
 
     const val NOTIFICATION_INFO_CHANNEL   = "FARSROIDX_INFO_NOTIFICATIONS"
     const val NOTIFICATION_WANING_CHANNEL = "FARSROIDX_WARNING_NOTIFICATIONS"
     const val NOTIFICATION_ERROR_CHANNEL  = "FARSROIDX_ERROR_NOTIFICATIONS"
+    const val NOTIFICATION_UPDATE_CHANNEL = "FARSROIDX_UPDATE_NOTIFICATIONS"
 
     object Icons {
 

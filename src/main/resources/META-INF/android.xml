@@ -1,0 +1,9 @@
+<idea-plugin>
+
+    <depends>com.intellij.modules.androidstudio</depends>
+
+    <extensions defaultExtensionNs="com.android.tools.idea.wizard.template">
+        <wizardTemplateProvider implementation="ir.farsroidx.m31.template.AndroidTemplateProviderImpl"/>
+    </extensions>
+
+</idea-plugin>

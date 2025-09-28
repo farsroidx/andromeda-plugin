@@ -5,7 +5,7 @@
 
     <name>Andromeda</name>
 
-    <vendor email="admin@farsroidx.com" url="https://m31.farsroidx.com">Farsroidx</vendor>
+    <vendor email="mohammadali.riazati@yahoo.com" url="https://github.com/farsroidx">Mohammad ali Riazati</vendor>
 
     <description><![CDATA[
         Supercharge your Jetpack Compose development with <strong>Andromeda</strong>! ⚡🚀
@@ -22,6 +22,11 @@
     ]]></description>
 
     <change-notes><![CDATA[
+        <h3>v1.2.0 - Bug Fixes & Improvements 🛠️</h3>
+        <ul>
+            <li>🐛 Fixed various bugs in <strong>Screen Generator</strong> to ensure correct file structure.</li>
+        </ul>
+        <hr>
         <h3>v1.0.1 - Bug Fixes & Improvements 🛠️</h3>
         <ul>
             <li>🐛 Fixed various bugs in <strong>Screen Generator</strong> to ensure correct file structure.</li>
@@ -48,42 +53,60 @@
     ]]></change-notes>
 
     <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.androidstudio</depends>
+
+    <depends optional="true" config-file="android.xml">org.jetbrains.android</depends>
+
+<!--    <extensions defaultExtensionNs="com.intellij">-->
+<!--        -->
+<!--        <toolWindow-->
+<!--            factoryClass="com.github.cnrture.quickprojectwizard.toolwindow.QuickProjectWizardToolWindowFactory"-->
+<!--            id="QuickProjectWizard"-->
+<!--            anchor="right"-->
+<!--            icon="/icons/pluginIcon.svg" />-->
+
+<!--    </extensions>-->
 
     <extensions defaultExtensionNs="com.intellij">
 
         <notificationGroup
             id="FARSROIDX_INFO_NOTIFICATIONS"
             displayType="BALLOON"
-            key="notification.group.name" />
+            key="notification.group.name"/>
 
         <notificationGroup
             id="FARSROIDX_WARNING_NOTIFICATIONS"
             displayType="BALLOON"
-            key="notification.group.name" />
+            key="notification.group.name"/>
 
         <notificationGroup
             id="FARSROIDX_ERROR_NOTIFICATIONS"
             displayType="BALLOON"
-            key="notification.group.name" />
+            key="notification.group.name"/>
 
-        <internalFileTemplate name="/fileTemplates/ComposeScreen.screen.ft" />
-        <internalFileTemplate name="/fileTemplates/ComposeScreen.ui_action.ft" />
-        <internalFileTemplate name="/fileTemplates/ComposeScreen.ui_event.ft" />
-        <internalFileTemplate name="/fileTemplates/ComposeScreen.ui_state.ft" />
-        <internalFileTemplate name="/fileTemplates/ComposeScreen.viewmodel.ft" />
+        <notificationGroup
+            id="FARSROIDX_UPDATE_NOTIFICATIONS"
+            displayType="BALLOON"
+            key="notification.group.name"/>
+
+        <internalFileTemplate name="/fileTemplates/ComposeScreen.screen.ft"/>
+        <internalFileTemplate name="/fileTemplates/ComposeScreen.ui_action.ft"/>
+        <internalFileTemplate name="/fileTemplates/ComposeScreen.ui_event.ft"/>
+        <internalFileTemplate name="/fileTemplates/ComposeScreen.ui_state.ft"/>
+        <internalFileTemplate name="/fileTemplates/ComposeScreen.viewmodel.ft"/>
 
     </extensions>
 
     <actions>
 
         <action
-            id="ir.farsroidx.m31.actions.NewScreenAction"
-            class="ir.farsroidx.m31.actions.NewScreenAction"
-            text="New Compose Screen"
-            icon="ir.farsroidx.m31.Andromeda.Icons.Compose"
-            description="Show a simple toast message">
+            id="ir.farsroidx.m31.actions.NewFeatureAction"
+            class="ir.farsroidx.m31.actions.NewFeatureAction"
+            text="New Compose Feature"
+            icon="ir.farsroidx.m31.AndromedaPlugin.Icons.Compose"
+            description="Creates a new screen feature using Jetpack Compose with ViewModel, UI state, and action classes">
 
-            <add-to-group group-id="NewGroup" anchor="first" />
+            <add-to-group group-id="NewGroup" anchor="first"/>
 
         </action>
 

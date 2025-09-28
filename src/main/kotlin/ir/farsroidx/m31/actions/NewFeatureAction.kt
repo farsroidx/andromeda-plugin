@@ -26,7 +26,7 @@ import javax.swing.JTextField
 import javax.swing.event.DocumentEvent
 import javax.swing.event.DocumentListener
 
-class NewScreenAction : AnAction("New Compose Screen") {
+class NewFeatureAction : AnAction("New Compose Feature") {
 
     private val pathRegex = "src/.*/(kotlin|java).+".toRegex()
 
@@ -250,7 +250,7 @@ class NewScreenAction : AnAction("New Compose Screen") {
 
                 add(
                     JLabel(
-                        "Screen name:"
+                        "Feature name:"
                     )
                 )
 
